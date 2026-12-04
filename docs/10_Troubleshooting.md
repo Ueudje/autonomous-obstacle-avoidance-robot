@@ -28,8 +28,9 @@ spot instead of driving forward.
 **Test.**
 
 1. Robot on blocks, so no wheel touches the floor.
-2. One channel at a time: `motorFL.run(FORWARD)`, `motorBL.run(FORWARD)`,
-   `motorBR.run(FORWARD)`, `motorFR.run(FORWARD)`, 1 s each.
+2. One channel at a time, using the names in the supplied sketch:
+   `motor1.run(FORWARD)`, `motor2.run(FORWARD)`, `motor3.run(FORWARD)`,
+   `motor4.run(FORWARD)`, 1 s each. Those are M1 to M4.
 3. Watch the *rotation direction* of each wheel, not the wiring colours.
 4. Repeat with `BACKWARD` and confirm each motor reverses.
 
@@ -275,7 +276,7 @@ threshold, because the pack could not supply the combined load.
 **Test.** Monitor the rail voltage while commanding the worst case: all four
 motors starting from standstill on the floor.
 
-**Observation.** The rail collapsed, and the Uno reset — the 3 s startup
+**Observation.** The rail collapsed, and the Uno reset — the 2 s startup
 sequence restarted, which was the clue that it was a reset and not a sensor
 fault.
 
