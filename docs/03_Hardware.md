@@ -57,10 +57,10 @@ and drawn in [`diagrams/pin_map_diagram.png`](../diagrams/pin_map_diagram.png).
 
 | Channel | Position | Sketch object |
 |---|---|---|
-| M1 | Front left | `AFMotor motorFL(1)` |
-| M2 | Back left | `AFMotor motorBL(2)` |
-| M3 | Back right | `AFMotor motorBR(3)` |
-| M4 | Front right | `AFMotor motorFR(4)` |
+| M1 | Front left | `AF_DCMotor motor1(1)` |
+| M2 | Back left | `AF_DCMotor motor2(2)` |
+| M3 | Back right | `AF_DCMotor motor3(3)` |
+| M4 | Front right | `AF_DCMotor motor4(4)` |
 
 Speed in the final firmware: `setSpeed(150)` on the 0–255 scale, i.e. about
 59 % of full command. There is no named speed constant.
