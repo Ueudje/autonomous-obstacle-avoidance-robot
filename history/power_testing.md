@@ -44,7 +44,7 @@ give satisfactory performance.
 * the rear pair failed to start more often than the front pair;
 * two packs of the same type behaved differently from each other;
 * the pack got noticeably worse as it discharged;
-* on the worst occasion the Uno restarted mid-run — visible as the 3 s startup
+* on the worst occasion the Uno restarted mid-run — visible as the 2 s startup
   LED blink happening again in the middle of a run.
 
 ### Diagnosis
