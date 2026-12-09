@@ -28,10 +28,10 @@ Every one of those produces a robot that does not go straight.
 ```
 1. Lift the robot onto blocks. No wheel touches the floor.
 2. One channel at a time, 1 s each:
-       motorFL.run(FORWARD)   -> record the ROTATION DIRECTION of M1
-       motorBL.run(FORWARD)   -> record M2
-       motorBR.run(FORWARD)   -> record M3
-       motorFR.run(FORWARD)   -> record M4
+       motor1.run(FORWARD)   -> record the ROTATION DIRECTION of M1
+       motor2.run(FORWARD)   -> record M2
+       motor3.run(FORWARD)   -> record M3
+       motor4.run(FORWARD)   -> record M4
 3. Repeat with BACKWARD. Each motor must reverse.
 4. Repeat with RELEASE. Each motor must coast to a stop.
 5. Only then: all four together.
