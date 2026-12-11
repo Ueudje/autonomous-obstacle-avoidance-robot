@@ -68,7 +68,7 @@ four-line change, not a redesign. Full analysis and the verification method:
 
 ![Pin map](diagrams/pin_map_diagram.png)
 
-**2. The loop blocks.** The sketch uses `millis()` for the two timed
+**2. The loop blocks.** The sketch uses `millis()` for the three timed
 `while` loops, but it also uses `delay()` ten times. The longest stretch in
 which no sensor is read is **5000 ms** — the whole front-obstacle sequence. The
 indicators keep blinking during a manoeuvre; the sensors do not.
