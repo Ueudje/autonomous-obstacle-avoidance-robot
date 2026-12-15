@@ -35,7 +35,7 @@ shipped sketch.**
 
 | # | Change | From | To | Shipped? |
 |---|---|---|---|---|
-| 1 | Timing model | `delay()` | `millis()` state machine | the robot was blind during every manoeuvre | **no** — 11 `delay()` calls remain |
+| 1 | Timing model | `delay()` | `millis()` state machine | the robot was blind during every manoeuvre | **no** — 10 `delay()` calls remain |
 | 2 | State count | 1 implicit path | 8 explicit states | every behaviour becomes nameable and testable | **no** — 3 branches |
 | 3 | Sensor reading | `digitalRead()` with `HIGH` meaning obstacle | `digitalRead()` with `SENSOR_ACTIVE_LOW` | a standard FC-51 pulls `OUT` LOW on an obstacle | **no** — `analogRead()` |
 | 4 | Polarity decision | duplicated per sensor | one function, `isObstacle()` | a different module becomes a one-character change | **no** — no switch exists |
