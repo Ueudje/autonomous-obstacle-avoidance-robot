@@ -208,7 +208,7 @@ if (random(2) == 0) { turnLeft(); } else { turnRight(); }
 `delay()` stops the entire program, and so does the body of the two timed
 `while` loops. Across the whole sequence — 1000 + 2000 + 1000 + 1000 ms — the
 sketch reads **no sensor at all**. The indicator blink is the only thing that
-keeps running, because it lives inside those three loops.
+keeps running, because it lives inside both of those loops.
 
 **Test.** Put an obstacle in front of the robot during the reverse phase and
 watch whether anything happens before the turn ends. This is test F9 in
