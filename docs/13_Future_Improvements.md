@@ -36,7 +36,7 @@ ten times.
 |---|---|
 | The robot drives into a wall it saw | no sensor is read for up to 5000 ms after a single triggering sample |
 | A new obstacle mid-manoeuvre is ignored | same cause |
-| The indicators are the only thing still alive | the blink runs *inside* the two timed loops; the scan does not |
+| The indicators are the only thing still alive | the blink runs *inside* the three timed loops; the scan does not |
 | Timing is hard to change | five durations, five literals, spread over four functions |
 
 **Option:** a `millis()` state machine with one state per step —
