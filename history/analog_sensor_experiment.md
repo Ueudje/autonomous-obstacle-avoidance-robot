@@ -70,7 +70,7 @@ The trimpot replaced the threshold, the firmware became simpler, and the
 
 **The timing knowledge was not wasted.** The `millis()` pattern that was
 originally needed for periodic recalibration is the same pattern that drives
-the two timed loops in the shipped firmware. The rest of the timing — ten
+the three timed loops in the shipped firmware. The rest of the timing — ten
 `delay()` calls — does not use it, which is the defect reported in
 [13 §1.1](../docs/13_Future_Improvements.md#11-make-the-loop-non-blocking).
 
